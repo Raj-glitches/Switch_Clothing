@@ -1,0 +1,19 @@
+:root {
+}
+
+/* Add explicit animations so the page looks intentional even if Tailwind isn't applying. */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.checkout-page-anim {
+  animation: fadeUp 260ms ease-out both;
+}
+
